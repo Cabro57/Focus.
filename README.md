@@ -3,7 +3,7 @@
 > **Sezgisel bir akış, kesintisiz bir odak.**  
 > *Flow with the vibe, code with intent.*
 
-![Focus Banner](https://img.freepik.com/free-vector/gradient-dynamic-blue-lines-background_23-2148995756.jpg?w=1200)
+![Focus App Preview](./public/preview.png)
 
 ## ✨ Vibe Coding Felsefesi
 
@@ -11,27 +11,45 @@ Bu proje, geleneksel yazılım geliştirme süreçlerinin ötesinde, modern **Vi
 
 - 🧠 **Sezgisel Akış:** Kodun değil, fikrin ve kullanıcı deneyiminin ön planda olduğu bir süreç.
 - 🤖 **AI-Native:** Yapay zekanın yaratıcı bir ortak olarak her satıra eşlik ettiği dinamik yapı.
-- 🎨 **Estetik Vizyon:** Sadece çalışan değil, aynı zamanda ruhu olan bir arayüz arayüsü.
+- 🎨 **Estetik Vizyon:** Sadece çalışan değil, aynı zamanda ruhu olan bir arayüz arayışı.
+
+---
+
+## � Öne Çıkan Özellikler
+
+Focus, sıradan bir görev listesinden çok daha fazlasını sunar:
+
+- 🧩 **Gelişmiş Alt Görev Sistemi:** Ana görevlerinizi parçalara ayırın ve ilerlemenizi yüzde tabanlı görsel göstergelerle takip edin.
+- 🌍 **Metadata Desteği:** Her göreve **konum** ve **bitiş tarihi** ekleyerek odağınızı mekan ve zamanla senkronize edin.
+- 🎨 **Görsel Özelleştirme:** Görevlerinizi özel renk paletleri (Purple, Pink, Blue, Green, Orange) ve ikonlarla (Star, Zap, Heart, vb.) kişiselleştirin.
+- 📦 **Arşiv Yönetimi:** Tamamlanan veya ertelenen görevleri ana ekranınızdan uzaklaştırın, odak noktanızı temiz tutun.
+- 🎭 **Akışkan Arayüz:** Framer Motion ile güçlendirilmiş, cam (glassmorphism) efektli ve mesh gradient arka planlı büyüleyici bir kullanıcı deneyimi.
+- 💾 **Kalıcı Bellek:** LocalStorage entegrasyonu ile tüm görevleriniz tarayıcınızda güvende kalır.
 
 ---
 
 ## 🛠 Teknik Stack
 
-Proje, modern web ekosisteminin en çevik araçlarıyla donatıldı:
-
-| Teknoloji | İkon | Rol |
-| :--- | :---: | :--- |
-| **React 19** | ⚛️ | UI Mimari |
-| **Vite** | ⚡ | Hızlı Geliştirme Ortamı |
-| **Tailwind CSS 4** | 🎨 | Estetik Stil Yönetimi |
-| **Framer Motion** | 🎬 | Akışkan Animasyonlar |
-| **Lucide Icons** | 💎 | Modern İkon Seti |
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![Framer Motion](https://img.shields.io/badge/Framer_Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white)
+![Lucide](https://img.shields.io/badge/Lucide_Icons-FF4B4B?style=for-the-badge&logo=lucide&logoColor=white)
 
 ---
 
-## 🚀 Hızlı Kurulum
+## 🌊 İşleyiş (Flow)
 
-Projenin vibe'ını yerelinde hissetmek için:
+Focus'un kullanımı basit bir döngü üzerine kuruludur:
+
+1. **Giriş (Input):** Hızlı giriş kutusuyla görevini anında listeye ekle.
+2. **Derinleş (Refine):** Görevi genişleterek alt görevler, konum ve tarih ekle.
+3. **Kişiselleştir (Style):** Göreve ruhunu katmak için renk ve ikon seç.
+4. **Odaklan ve Bitir (Action):** Görevi tamamla ve karmaşayı önlemek için arşive gönder.
+
+---
+
+## 💻 Kurulum ve Başlangıç
 
 1. **Repoyu Klonla:**
    ```bash
@@ -48,12 +66,6 @@ Projenin vibe'ını yerelinde hissetmek için:
    ```bash
    npm run dev
    ```
-
----
-
-## 🌊 Akışa Katıl
-
-Bu proje sürekli evrim geçiren bir deneyi temsil ediyor. Fikirlerinle akışı zenginleştirmekten çekinme!
 
 ---
 
